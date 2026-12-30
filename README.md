@@ -8,19 +8,27 @@
 </p>
 
 <p align="center">
+  <strong>Backend · Cloud engineering · Redes y ciberseguridad</strong><br/>
+  Ecuador · Proyectos de ingeniería de sistemas
+</p>
+
+<p align="center">
   <a href="#sobre-mí">Sobre mí</a> ·
   <a href="#proyectos">Proyectos</a> ·
+  <a href="#atlas-de-repositorios">Atlas de repositorios</a> ·
   <a href="#tecnologías">Tecnologías</a> ·
   <a href="#actividad-en-github">Actividad</a>
 </p>
 
 ## Sobre mí
 
-Soy **Emilio Granda**, ingeniero de sistemas de **Ecuador**. Me interesan la ciberseguridad, el monitoreo de redes y la infraestructura. También desarrollo aplicaciones web y APIs con Python, FastAPI y AWS.
+Soy **Emilio Granda**, de Ecuador. Mi enfoque es la ingeniería de sistemas, el desarrollo de aplicaciones web y la infraestructura que las sostiene. Me interesa conectar el backend, la nube y la seguridad con una buena experiencia de usuario.
 
-- **Proyecto actual.** Implementación de monitoreo de red con **Zabbix** y seguridad perimetral con **pfSense**.
-- **Infraestructura y desarrollo.** Migración de servicios de **Java a Go** y gestión de contenedores con **Docker**.
-- **Ciberseguridad.** Pruebas de penetración en entornos controlados y análisis de vulnerabilidades con **Kali Linux**.
+| Desarrollo e infraestructura | Redes y seguridad |
+| :-- | :-- |
+| APIs REST con Python, FastAPI y Go; migración de servicios Java → Go. | Monitoreo de red con Zabbix y seguridad perimetral con pfSense. |
+| Contenedores con Docker y prácticas de despliegue en AWS. | Análisis de vulnerabilidades con Kali Linux en entornos controlados. |
+| Diseño de interfaces y documentación técnica de proyectos. | Validación de permisos, protección de datos y aprendizaje continuo en ciberseguridad. |
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal animada con Python, FastAPI, AWS, Docker, Zabbix y pfSense" />
 
@@ -28,13 +36,20 @@ Soy **Emilio Granda**, ingeniero de sistemas de **Ecuador**. Me interesan la cib
 
 ## Proyectos
 
+### Ingeniería en la nube
+
 <a href="https://github.com/ESGE-2804/Acortador-de-enlaces-AWS">
-  <img src="./assets/acortador-aws.svg" width="100%" alt="Abrir el acortador de enlaces en AWS" />
+  <img src="./assets/acortador-aws.svg" width="100%" alt="Acortador de enlaces: arquitectura S3, EC2, FastAPI y DynamoDB" />
 </a>
 
-Una aplicación para generar enlaces cortos. La interfaz se sirve desde **Amazon S3**, la API de **FastAPI** corre en **Amazon EC2** detrás de **Nginx** y **DynamoDB** almacena los enlaces.
+Experimento full-stack de acortamiento de enlaces: frontend en **Amazon S3**, API de **FastAPI** en **EC2** detrás de **Nginx** y persistencia en **DynamoDB**. El repositorio conserva la documentación de despliegue.
 
-[Ver el código y la guía de despliegue →](https://github.com/ESGE-2804/Acortador-de-enlaces-AWS#readme)
+[Ver arquitectura y código →](https://github.com/ESGE-2804/Acortador-de-enlaces-AWS#readme)
+
+| Proyecto | Qué demuestra |
+| :-- | :-- |
+| **[Microservicios AWS](https://github.com/ESGE-2804/microservicios-aws)** | Cuatro APIs (Python, Java, Go y Node.js), Docker Compose con SQLite y arquitectura ECS Fargate con DynamoDB. |
+| **[VideoTube Lite](https://github.com/ESGE-2804/videotube-lite-)** | Práctica de CI/CD mediante GitHub Actions, alojamiento estático en S3, IAM/OIDC y CloudFormation. |
 
 ### Proyectos seleccionados
 
@@ -56,7 +71,7 @@ Una aplicación para generar enlaces cortos. La interfaz se sirve desde **Amazon
 <details>
 <summary><strong>Archivo de proyectos migrados</strong></summary>
 
-Estos nueve proyectos de mi cuenta anterior conservan su historial de Git.
+Proyectos académicos de mi cuenta anterior, reunidos en mi perfil actual.
 
 | Área | Proyectos |
 | :-- | :-- |
@@ -66,6 +81,54 @@ Estos nueve proyectos de mi cuenta anterior conservan su historial de Git.
 | Prácticas | [Examen práctico](https://github.com/ESGE-2804/First-term-exam---Practical) · [Taller de paquetes](https://github.com/ESGE-2804/Taller_Paquetes) · [HTML](https://github.com/ESGE-2804/HTML) · [Cifrado XOR](https://github.com/ESGE-2804/Encriptador-Desencriptador-XOR) |
 
 </details>
+
+## Atlas de repositorios
+
+Una vista de mi trabajo público: lenguajes, proyectos y actividad representados visualmente. Cada proyecto destacado conduce a su repositorio original.
+
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=esge-2804">
+  <picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=esge-2804&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F330540858%3Fv%3D4&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=esge-2804&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F330540858%3Fv%3D4&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Atlas de los repositorios públicos de ESGE-2804" />
+</picture>
+</a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=esge-2804&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=esge-2804&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Leyenda de los lenguajes del mapa" />
+</picture>
+
+<details>
+<summary><strong>Explorar cuatro repositorios del mapa</strong></summary>
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/ESGE-2804/microservicios-aws"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=esge-2804&amp;i=0&amp;r=microservicios-aws&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=esge-2804&amp;i=0&amp;r=microservicios-aws&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Microservicios AWS" />
+</picture></a></td>
+    <td width="50%"><a href="https://github.com/ESGE-2804/HTML"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=esge-2804&amp;i=1&amp;r=HTML&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=esge-2804&amp;i=1&amp;r=HTML&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="HTML: prácticas de desarrollo web" />
+</picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ESGE-2804/Taller_Paquetes"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=esge-2804&amp;i=2&amp;r=Taller_Paquetes&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=esge-2804&amp;i=2&amp;r=Taller_Paquetes&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Taller de paquetes" />
+</picture></a></td>
+    <td width="50%"><a href="https://github.com/ESGE-2804/Golang_UIDEPETS"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=esge-2804&amp;i=3&amp;r=Golang_UIDEPETS&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=esge-2804&amp;i=3&amp;r=Golang_UIDEPETS&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="UIDEPETS en Go" />
+</picture></a></td>
+  </tr>
+</table>
+
+</details>
+
+<sub>Visualización basada en repositorios públicos · <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=esge-2804">GitSkins</a> · <a href="https://github.com/ESGE-2804?tab=repositories">Todos los repositorios</a></sub>
+
+<img src="./assets/separador.svg" width="100%" alt="" />
 
 ## Tecnologías
 
@@ -91,9 +154,19 @@ Estos nueve proyectos de mi cuenta anterior conservan su historial de Git.
   </tr>
 </table>
 
+**También trabajo con:** SQLite, DynamoDB, HTML, CSS, JavaScript, Git, GitHub Actions y CloudFormation.
+
 <img src="./assets/separador.svg" width="100%" alt="" />
 
 ## Actividad en GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=esge-2804&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=esge-2804&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Actividad pública de las últimas 26 semanas en GitHub" />
+</picture>
+
+<details>
+<summary><strong>Estadísticas, historial y animación de contribuciones</strong></summary>
 
 <p align="center">
   <a href="https://github.com/ESGE-2804#contributions">
@@ -120,6 +193,8 @@ Estos nueve proyectos de mi cuenta anterior conservan su historial de Git.
   </picture>
 </p>
 
+</details>
+
 ## Fuera del código
 
 Juego Valorant, Overwatch y GTA V. Escucho black metal y funk rock.
@@ -133,3 +208,8 @@ Juego Valorant, Overwatch y GTA V. Escucho black metal y funk rock.
 - **SSD** · 1 TB
 
 </details>
+
+<p align="center">
+  <sub>Desarrollar · Aprender · Mejorar</sub><br/>
+  <a href="mailto:emiliosgranda@gmail.com">Contacto</a> · <a href="https://github.com/ESGE-2804?tab=repositories">Ver código</a>
+</p>
